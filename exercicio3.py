@@ -1,0 +1,7 @@
+a = input('Digite algo: ')
+# print('O tipo primitivo desse valor é', type(a))
+print('é um número?', a.isnumeric())
+print('é alfabetico?', a.isalpha())
+print('é alfanumerico?', a.isalnum())
+print('Esta em maiusculas?', a.isupper())
+print('Esta em minusculas?', a.islower())
