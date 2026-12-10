@@ -23,5 +23,5 @@
 - Operadores Aritmeticos
     - exercicio4.py
 
-Erros encontrados:
+##### 5.Erros encontrados:
 - no exercício4.py utilizamos o ^ para centralizar o texto em 20 caracteres e preencher os espaços vazios o o caractere '=', no entanto ao tentar fazer isso no mac o símbolo pelo teclado (ˆ, U+02C6) é diferente do conhecido pelo python (^, U+005E).
